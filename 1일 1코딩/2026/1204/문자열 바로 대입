@@ -1,0 +1,3 @@
+a="five"
+b="I eat %s apples." % a
+print(b)
